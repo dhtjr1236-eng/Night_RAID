@@ -2,6 +2,8 @@
 
 > **전술 전장을 Unity 6 URP로 완벽 재현한 3D 슈팅 액션 게임입니다."**
 
+
+this is c# project
 ---
 
 ## 🎮 프로젝트 소개 (About)
