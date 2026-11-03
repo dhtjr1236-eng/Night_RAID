@@ -20,12 +20,10 @@ this is c# project
 * **Secondary (보조무기):** D-Eagle Crimson Hunter, Dual Beretta Gunslinger (패닝 난사)
 * **Melee (근접무기):** DualSword Phantom Slayer (공간 절단), Warhammer Storm Giant (대지 분쇄)
 
-### ⚾ 2. 개성 만점 보스 시스템 (Two-Way Bosses)
+### ⚾ 2. 개성 만점 보스 시스템 (Two-Way Bosses) (추후 삭제/수정 예정)
 * **#17 Shohei Ohtani (오타니 쇼헤이):** 160km/h 패스트볼, 스위퍼 투구, 투타 겸업 추격 패턴
 * **#51 Jung Hoo Lee (이정후):** 바람의 손자 근접 추격, 오라클 돌풍(이동속도 감소), 꽈당 패턴
------
-추후 삭제/수정 예정
------
+
 
 ### 🗺️ 3. 전술 전장 및 상호작용 오브젝트
 * **Valley of the End :** 거대 석상, 번개 플래시가 치는 폭우 속 격전지
