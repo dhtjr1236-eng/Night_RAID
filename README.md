@@ -56,8 +56,3 @@ this is c# project
 
 ---
 
-## 🚀 시작하기 (Getting Started)
-1. 이 리포지토리를 클론(Clone)하거나 다운로드합니다.
-2. **Unity Hub**를 통해 유니티 6 (6000.6.6f1 이상) 버전으로 프로젝트를 엽니다.
-3. `Assets/NightRaid/Scenes` 또는 `Tools > Night Raid > Create Demo Scene`을 통해 데모 씬을 로드합니다.
-4. 상단의 **Play (▶)** 버튼을 눌러 게임을 플레이합니다!
